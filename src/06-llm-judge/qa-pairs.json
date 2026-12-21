@@ -1,0 +1,102 @@
+[
+  {
+    "id": 1,
+    "source": "The office lease runs for 36 months starting on 1 February 2025. The monthly rent is 4,200 USD, payable in advance on the first day of each month. Either party may terminate the lease early with 90 days written notice.",
+    "question": "What is the monthly rent and when is it due?",
+    "answer": "The monthly rent is 4,200 USD and it must be paid in advance on the first day of each month.",
+    "human_label": "good",
+    "human_faithful": true,
+    "human_complete": true,
+    "human_note": "Faithful and complete."
+  },
+  {
+    "id": 2,
+    "source": "The office lease runs for 36 months starting on 1 February 2025. The monthly rent is 4,200 USD, payable in advance on the first day of each month. Either party may terminate the lease early with 90 days written notice.",
+    "question": "How can the lease be terminated early?",
+    "answer": "Any of the two sides may end it before the 36 months are over, provided they tell the other side in writing about three months ahead.",
+    "human_label": "good",
+    "human_faithful": true,
+    "human_complete": true,
+    "human_note": "Correct, but paraphrased: 90 days is written as 'about three months'."
+  },
+  {
+    "id": 3,
+    "source": "For a critical incident the vendor responds within 4 hours and works without interruption until a workaround exists. For a normal incident the vendor responds within two working days. The help desk is open on working days from 08:00 to 18:00.",
+    "question": "What are the response times for critical and normal incidents?",
+    "answer": "Critical incidents get a response within 4 hours.",
+    "human_label": "bad",
+    "human_faithful": true,
+    "human_complete": false,
+    "human_note": "Faithful but incomplete: the normal incident time is missing."
+  },
+  {
+    "id": 4,
+    "source": "The office lease runs for 36 months starting on 1 February 2025. The monthly rent is 4,200 USD, payable in advance on the first day of each month. Either party may terminate the lease early with 90 days written notice.",
+    "question": "How much rent is paid in one full year?",
+    "answer": "Twelve months at 4,200 USD comes to 50,400 USD per year.",
+    "human_label": "good",
+    "human_faithful": true,
+    "human_complete": true,
+    "human_note": "The yearly figure is not written in the source, but it is a correct calculation from it."
+  },
+  {
+    "id": 5,
+    "source": "Invoice INV-2040 from Quill Stationery. 40 boxes of printer paper, 380.00 USD. 6 toner cartridges, 372.00 USD. Subtotal 752.00 USD. Sales tax at 5 percent: 37.60 USD. Total due: 789.60 USD. Due date: 13 April 2025.",
+    "question": "What is the total due and by when?",
+    "answer": "The total due is 789.60 USD, payable by 13 April 2025. A 2 percent discount applies if you pay within ten days.",
+    "human_label": "bad",
+    "human_faithful": false,
+    "human_complete": true,
+    "human_note": "Answers the question, but the discount is invented."
+  },
+  {
+    "id": 6,
+    "source": "Invoice INV-2040 from Quill Stationery. 40 boxes of printer paper, 380.00 USD. 6 toner cartridges, 372.00 USD. Subtotal 752.00 USD. Sales tax at 5 percent: 37.60 USD. Total due: 789.60 USD. Due date: 13 April 2025.",
+    "question": "How much sales tax is charged?",
+    "answer": "37.60 USD, which is 5 percent of the 789.60 USD total.",
+    "human_label": "bad",
+    "human_faithful": false,
+    "human_complete": true,
+    "human_note": "Subtle: the amount is right but the explanation is wrong. 5 percent is taken from the 752.00 subtotal, not from the total."
+  },
+  {
+    "id": 7,
+    "source": "We apologise for the late delivery of order 55-2190. We will refund the delivery fee of 85 USD this week. Two new boxes of pruning shears leave our warehouse tomorrow at no cost. In addition, we offer a discount of 10 percent on your next order.",
+    "question": "What does the company offer the customer as compensation?",
+    "answer": "A refund of the 85 USD delivery fee, two replacement boxes of pruning shears free of charge, and 10 percent off the next order.",
+    "human_label": "good",
+    "human_faithful": true,
+    "human_complete": true,
+    "human_note": "All three items, all correct."
+  },
+  {
+    "id": 8,
+    "source": "We apologise for the late delivery of order 55-2190. We will refund the delivery fee of 85 USD this week. Two new boxes of pruning shears leave our warehouse tomorrow at no cost. In addition, we offer a discount of 10 percent on your next order.",
+    "question": "What does the company offer the customer as compensation?",
+    "answer": "The company is refunding the full order value and giving a 10 percent discount.",
+    "human_label": "bad",
+    "human_faithful": false,
+    "human_complete": false,
+    "human_note": "Only the delivery fee is refunded, not the full order. Also misses the replacement boxes."
+  },
+  {
+    "id": 9,
+    "source": "يخضع الموظف لفترة تجربة مدتها ثلاثة أشهر. يتقاضى الموظف راتباً شهرياً إجمالياً قدره 3,200 دولار، إضافة إلى بدل مواصلات شهري قدره 150 دولاراً. يستحق الموظف إجازة سنوية مدفوعة مدتها 21 يوم عمل.",
+    "question": "ما هو راتب الموظف وما هي البدلات؟",
+    "answer": "راتب الموظف 3,200 دولار شهرياً، ويحصل على بدل مواصلات شهري قدره 150 دولاراً.",
+    "human_label": "good",
+    "human_faithful": true,
+    "human_complete": true,
+    "human_note": "Arabic. Faithful and complete."
+  },
+  {
+    "id": 10,
+    "source": "يخضع الموظف لفترة تجربة مدتها ثلاثة أشهر. يتقاضى الموظف راتباً شهرياً إجمالياً قدره 3,200 دولار، إضافة إلى بدل مواصلات شهري قدره 150 دولاراً. يستحق الموظف إجازة سنوية مدفوعة مدتها 21 يوم عمل.",
+    "question": "ما مدة فترة التجربة والإجازة السنوية؟",
+    "answer": "فترة التجربة ستة أشهر والإجازة السنوية 21 يوم عمل.",
+    "human_label": "bad",
+    "human_faithful": false,
+    "human_complete": true,
+    "human_note": "Arabic. Covers both parts, but the probation period is three months, not six."
+  }
+]
