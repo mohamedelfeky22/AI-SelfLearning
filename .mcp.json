@@ -1,0 +1,9 @@
+{
+  "mcpServers": {
+    "lab-docs": {
+      "type": "stdio",
+      "command": "dotnet",
+      "args": ["run", "--project", "src/03-mcp-server", "--no-build"]
+    }
+  }
+}
