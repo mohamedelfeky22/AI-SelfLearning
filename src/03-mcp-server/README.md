@@ -48,7 +48,7 @@ The same thing with the CLI instead of the file (run from the repo root):
 claude mcp add --scope project lab-docs -- dotnet run --project src/03-mcp-server --no-build
 
 # or only for me, usable from any folder (absolute path to the built dll)
-claude mcp add --scope user lab-docs -- dotnet D:\Personal\dotnet-ai-lab\src\03-mcp-server\bin\Debug\net10.0\03-mcp-server.dll
+claude mcp add --scope user lab-docs -- dotnet D:\Personal\AI-SelfLearing\src\03-mcp-server\bin\Debug\net10.0\03-mcp-server.dll
 
 claude mcp list            # shows the server and its status
 claude mcp remove lab-docs # undo

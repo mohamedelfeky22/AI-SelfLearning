@@ -1,4 +1,4 @@
-# dotnet-ai-lab
+# AI-SelfLearing
 
 Personal practice repo: small C# console exercises around LLM basics, all running against a **local Ollama** server.
 
