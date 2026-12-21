@@ -24,6 +24,19 @@ Personal practice repo: small C# console exercises around LLM basics, all runnin
 
 Each folder has its own README with the goal, how to run it and the real output of a run.
 
+## Results of my run
+
+Windows 11, CPU inference, `qwen2.5:7b-instruct-q4_K_M` and `bge-m3`, .NET SDK 10.0.201. Details are in each folder.
+
+| Exercise | Builds | Ran | Key numbers |
+|----------|:------:|:---:|-------------|
+| 01-tokens-latency-json | yes | yes | 43 / 191 / 478 prompt tokens -> 8.9 / 12.4 / 23.6 s; about 8 tokens/sec; 5 calls = 0.0077 USD at 3 / 15 USD per 1M tokens; 5 of 6 fields extracted and validated, 1 correctly empty |
+| 02-tool-calling-agent | yes | yes | 4 tasks, 10 model calls, 6 tool calls, 1 archive approved, 1 denied, 1 tool exception handled, 52.8 s |
+| 03-mcp-server | yes | yes | 2 tools listed, 3 tool calls over raw JSON-RPC (2 ok, 1 expected error); Claude Code lists the server as pending approval |
+| 04-rag-eval | yes | yes | recall@1: BM25 58-67%, embeddings 91.7%, hybrid 67-75%; recall@3: 83.3% / 100% / 91.7% |
+| 05-classification-metrics | yes | yes | accuracy: keyword rule 50%, Naive Bayes 30%, LLM 95% (F1 94.7%); 0.03 ms vs 1,692 ms per message |
+| 06-llm-judge | yes | yes | agreement with human 100% (run 1) and 90% (run 2); 1 of 10 verdicts changed between runs |
+
 ## Run
 
 ```powershell
