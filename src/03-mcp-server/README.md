@@ -96,7 +96,12 @@ Also checked:
   root) answers `initialize` with clean JSON on the first stdout line.
 - `claude mcp list` in the repo root shows
   `lab-docs: dotnet run --project src/03-mcp-server --no-build - Pending approval`, so Claude Code finds the
-  project server. It was **not** approved or used from inside Claude Code in this run; that step is manual.
+  project server.
+- After approving `lab-docs`, it was used from inside a Claude Code session with the prompt "use lab-docs to find
+  the cleaning invoice and show me its text". Claude Code called `search_documents("cleaning invoice")`, which
+  returned DOC-005 (`invoices`, "Invoice INV-2032 - Maple Facility Care") as the first of 5 matches, then
+  `get_document("DOC-005")`, which returned the full text: "Cleaning services for March. Amount due 950 USD. One
+  extra deep-cleaning visit charged at 120 USD. Total 1,070 USD."
 
 Notes from the transcript:
 
