@@ -9,3 +9,4 @@ One exercise folder per course section. All exercises follow [RULES.md](RULES.md
 
 | Section | Folder | Status | Key result |
 |---------|--------|--------|------------|
+| S1: GenAI concepts | [s01-prompt-lab](s01-prompt-lab) | Done | qwen2.5:7b: 12/12 with few-shot; llama3.2: 11/12 zero-shot, 8/12 few-shot (2026-12-29) |

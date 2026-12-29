@@ -1,0 +1,14 @@
+[
+  { "text": "My order arrived two weeks late and the box was crushed.", "label": "Complaint" },
+  { "text": "What time does your downtown branch close on Fridays?", "label": "Question" },
+  { "text": "The support agent solved my problem in five minutes. Fantastic service!", "label": "Praise" },
+  { "text": "Please send me a copy of last month's invoice.", "label": "Request" },
+  { "text": "I have been charged twice this month and nobody answers my emails.", "label": "Complaint" },
+  { "text": "Could you change the delivery address on my order to my office?", "label": "Request" },
+  { "text": "التطبيق يتعطل كل مرة أحاول فيها الدفع، وهذا مزعج جداً.", "label": "Complaint" },
+  { "text": "هل يمكنني استخدام نفس الحساب على جهازين؟", "label": "Question" },
+  { "text": "شكراً لكم، المنتج ممتاز وجودته فاقت توقعاتي.", "label": "Praise" },
+  { "text": "أرجو إلغاء اشتراكي ابتداءً من الشهر القادم.", "label": "Request" },
+  { "text": "كم تستغرق عملية استرداد المبلغ عادةً؟", "label": "Question" },
+  { "text": "فريق التوصيل كان محترماً وسريعاً للغاية، أحسنتم.", "label": "Praise" }
+]
