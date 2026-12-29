@@ -5,6 +5,13 @@
 
 # dotenv files
 .env
+.env.*
+!.env.example
+
+# secrets (use `dotnet user-secrets` or environment variables)
+secrets.json
+*.secrets.json
+secrets/
 
 # User-specific files
 *.rsuser
