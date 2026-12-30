@@ -1,0 +1,47 @@
+{
+  "documents": [
+    { "id": "EN1", "language": "en",
+      "text": "INVOICE\nBluewave Office Supplies\nDate: 12 March 2026\nA4 paper, 10 boxes: 250.00\nBallpoint pens: 40.00\nStaplers: 60.00\nTotal due: USD 350.00",
+      "vendor": "Bluewave Office Supplies", "date": "2026-03-12", "total": 350, "currency": "USD", "category": "Office", "lines": [250, 40, 60] },
+    { "id": "EN2", "language": "en",
+      "text": "Dear customer,\nThis is to confirm the charge of EUR 1,200.00 for the annual software licence renewal, dated 2026-01-05.\nKind regards,\nNorthpeak Software",
+      "vendor": "Northpeak Software", "date": "2026-01-05", "total": 1200, "currency": "EUR", "category": "IT", "lines": [] },
+    { "id": "EN3", "language": "en",
+      "text": "Sparkle Cleaning Services - Invoice\nIssued: April 30, 2026\nOffice cleaning, April: $400.00\nWindow cleaning: $80.00\nAmount payable: $480.00",
+      "vendor": "Sparkle Cleaning Services", "date": "2026-04-30", "total": 480, "currency": "USD", "category": "Cleaning", "lines": [400, 80] },
+    { "id": "EN4", "language": "en",
+      "text": "INVOICE\nCedar Travel Agency\n18/05/2026\nReturn flight ticket: 3,400 AED\nHotel, 2 nights: 900 AED\nAirport transfer: 150 AED\nTOTAL: 4,450 AED",
+      "vendor": "Cedar Travel Agency", "date": "2026-05-18", "total": 4450, "currency": "AED", "category": "Travel", "lines": [3400, 900, 150] },
+    { "id": "EN5", "language": "en",
+      "text": "Metro Power Company\nElectricity bill dated 2 June 2026\nConsumption charge: 1,830.50 EGP\nService fee: 69.50 EGP\nPlease pay 1,900.00 EGP",
+      "vendor": "Metro Power Company", "date": "2026-06-02", "total": 1900, "currency": "EGP", "category": "Utilities", "lines": [1830.5, 69.5] },
+    { "id": "AR1", "language": "ar",
+      "text": "فاتورة\nمؤسسة النخيل للأدوات المكتبية\nالتاريخ: 7 فبراير 2026\nملفات وأوراق: 180 ريال سعودي\nأحبار طابعة: 320 ريال سعودي\nالإجمالي: 500 ريال سعودي",
+      "vendor": "مؤسسة النخيل للأدوات المكتبية", "date": "2026-02-07", "total": 500, "currency": "SAR", "category": "Office", "lines": [180, 320] },
+    { "id": "AR2", "language": "ar",
+      "text": "شركة الأفق للحلول التقنية\nتاريخ الفاتورة: 2026-03-20\nصيانة الخادم: 4000 جنيه مصري\nترخيص مضاد الفيروسات: 1500 جنيه مصري\nالمبلغ المستحق: 6000 جنيه مصري",
+      "vendor": "شركة الأفق للحلول التقنية", "date": "2026-03-20", "total": 6000, "currency": "EGP", "category": "IT", "lines": [4000, 1500] },
+    { "id": "AR3", "language": "ar",
+      "text": "السادة العملاء الكرام،\nنفيدكم بأن قيمة خدمات النظافة لشهر أبريل هي 750 درهم إماراتي، بتاريخ 1 مايو 2026.\nمع التحية،\nشركة اللمعة لخدمات النظافة",
+      "vendor": "شركة اللمعة لخدمات النظافة", "date": "2026-05-01", "total": 750, "currency": "AED", "category": "Cleaning", "lines": [] },
+    { "id": "AR4", "language": "ar",
+      "text": "وكالة الرحال للسفر والسياحة\nالتاريخ: ١٥ يونيو ٢٠٢٦\nتذكرة طيران: ٢٢٠٠ ريال سعودي\nإقامة فندقية: ١١٠٠ ريال سعودي\nالإجمالي: ٣٣٠٠ ريال سعودي",
+      "vendor": "وكالة الرحال للسفر والسياحة", "date": "2026-06-15", "total": 3300, "currency": "SAR", "category": "Travel", "lines": [2200, 1100] },
+    { "id": "AR5", "language": "ar",
+      "text": "شركة ينابيع المدينة للمياه\nفاتورة استهلاك المياه\nالتاريخ: 09/07/2026\nقيمة الاستهلاك: 265 جنيه مصري\nرسوم الخدمة: 35 جنيه مصري\nالإجمالي: 300 جنيه مصري",
+      "vendor": "شركة ينابيع المدينة للمياه", "date": "2026-07-09", "total": 300, "currency": "EGP", "category": "Utilities", "lines": [265, 35] }
+  ],
+  "reviews": [
+    { "text": "The delivery was quick and everything works perfectly.", "sentiment": "positive" },
+    { "text": "The printer broke after two days and support never replied.", "sentiment": "negative" },
+    { "text": "The parcel arrived on Tuesday. It contains one keyboard.", "sentiment": "neutral" },
+    { "text": "خدمة ممتازة وموظفون متعاونون، سأتعامل معكم مرة أخرى.", "sentiment": "positive" },
+    { "text": "تأخر الطلب كثيراً ووصلت العلبة ممزقة.", "sentiment": "negative" },
+    { "text": "استلمت الطلب اليوم ولم أستخدمه بعد.", "sentiment": "neutral" }
+  ],
+  "translations": [
+    { "arabic": "يرجى سداد الفاتورة قبل نهاية الشهر.", "reference": "Please pay the invoice before the end of the month." },
+    { "arabic": "تم شحن طلبكم وسيصل خلال ثلاثة أيام عمل.", "reference": "Your order has been shipped and will arrive within three working days." },
+    { "arabic": "نعتذر عن الخطأ في المبلغ، وسنرسل فاتورة مصححة.", "reference": "We apologise for the error in the amount; we will send a corrected invoice." }
+  ]
+}
