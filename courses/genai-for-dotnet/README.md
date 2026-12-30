@@ -10,3 +10,4 @@ One exercise folder per course section. All exercises follow [RULES.md](RULES.md
 | Section | Folder | Status | Key result |
 |---------|--------|--------|------------|
 | S1: GenAI concepts | [s01-prompt-lab](s01-prompt-lab) | Done | qwen2.5:7b: 12/12 with few-shot; llama3.2: 11/12 zero-shot, 8/12 with 3 examples, 6/12 with 4 (2026-12-30) |
+| S2: .NET + AI ecosystem | [s02-meai-providers](s02-meai-providers) | Done | llama3.2: 9.3 s first call, 28 ms from cache (2026-12-30) |
