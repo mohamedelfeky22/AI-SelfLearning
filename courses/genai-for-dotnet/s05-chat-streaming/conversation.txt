@@ -1,0 +1,12 @@
+Hi, I am Sami and I am planning a community garden called Palm Corner.
+The garden has a budget of 750 dollars and opens on 15 March.
+Which three vegetables are easy for beginners to grow?
+How often should I water tomatoes in a hot climate?
+What is a simple way to make compost at home?
+How can I keep aphids away without chemicals?
+Suggest one activity for children on the opening day.
+What are my name, the garden name, its budget and its opening date?
+/stats
+/history
+/reset
+/stats
