@@ -24,6 +24,21 @@ public sealed record PromptStyle(
         Label: Request
         """;
 
+    // The same three examples plus one for Praise, in the order of Labels.All.
+    private const string ExamplesPerLabel = """
+        Message: The charger stopped working after one day.
+        Label: Complaint
+
+        Message: هل لديكم فرع في الإسكندرية؟
+        Label: Question
+
+        Message: تجربة رائعة، شكراً على حسن تعاملكم.
+        Label: Praise
+
+        Message: Please add a second user to my account.
+        Label: Request
+        """;
+
     private static readonly JsonElement Schema = JsonSerializer.SerializeToElement(new
     {
         type = "object",
@@ -56,6 +71,9 @@ public sealed record PromptStyle(
             ],
             Labels.FromJson,
             ChatResponseFormat.ForJsonSchema(Schema)),
+        new("few-shot-4",
+            text => [User($"{Task}\nReply with the label only.\n\n{ExamplesPerLabel}\n\nMessage: {text}\nLabel:")],
+            Labels.FromText),
     ];
 
     private static ChatMessage User(string text) => new(ChatRole.User, text);

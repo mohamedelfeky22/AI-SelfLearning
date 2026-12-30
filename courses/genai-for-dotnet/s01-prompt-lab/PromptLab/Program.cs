@@ -9,6 +9,9 @@ var models = (Environment.GetEnvironmentVariable("LAB_MODELS") ?? "llama3.2,qwen
 var messages = JsonSerializer.Deserialize<List<Message>>(
     File.ReadAllText(Path.Combine(AppContext.BaseDirectory, "messages.json")), JsonSerializerOptions.Web)!;
 
+var only = Environment.GetEnvironmentVariable("LAB_STYLES")?.Split(',');
+var styles = PromptStyle.All.Where(s => only?.Contains(s.Name) ?? true).ToArray();
+
 var runs = new List<Run>();
 foreach (var model in models)
 {
@@ -16,7 +19,7 @@ foreach (var model in models)
     IChatClient chat = ollama;
     await chat.GetResponseAsync("Say OK."); // warm-up: model load time is not measured
 
-    foreach (var style in PromptStyle.All)
+    foreach (var style in styles)
     {
         var options = new ChatOptions { Temperature = 0, Seed = 42, MaxOutputTokens = 30, ResponseFormat = style.Format };
         var answers = new List<Answer>();

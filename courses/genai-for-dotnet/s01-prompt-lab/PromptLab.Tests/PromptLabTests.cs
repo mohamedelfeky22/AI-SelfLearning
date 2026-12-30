@@ -1,4 +1,5 @@
 using System.Text.Json;
+using System.Text.RegularExpressions;
 using PromptLab;
 
 public class PromptLabTests
@@ -40,9 +41,19 @@ public class PromptLabTests
     {
         var messages = JsonSerializer.Deserialize<List<Message>>(
             File.ReadAllText(Path.Combine(AppContext.BaseDirectory, "messages.json")), JsonSerializerOptions.Web)!;
-        var fewShot = PromptStyle.All.Single(s => s.Name == "few-shot").Build("x")[0].Text;
+        Assert.All(PromptStyle.All, style =>
+        {
+            var prompt = string.Join("\n", style.Build("x").Select(m => m.Text));
+            Assert.All(messages, m => Assert.DoesNotContain(m.Text, prompt));
+        });
+    }
 
-        Assert.All(messages, m => Assert.DoesNotContain(m.Text, fewShot));
+    [Fact]
+    public void FewShot4_has_exactly_one_example_per_label()
+    {
+        var prompt = PromptStyle.All.Single(s => s.Name == "few-shot-4").Build("x")[0].Text;
+
+        Assert.All(Labels.All, label => Assert.Single(Regex.Matches(prompt, $"Label: {label}")));
     }
 
     [Fact]
